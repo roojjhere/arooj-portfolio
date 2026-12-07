@@ -850,6 +850,7 @@ footer p {
 @media (max-width: 480px) {
     .navbar {
     padding: 20px 15px;
+    gap: 15px;
     }
 
     .logo {
@@ -857,7 +858,9 @@ footer p {
     }
 
     .navbar nav {
-    gap: 12px 16px;
+    width: 100%;
+    justify-content: center;
+    gap: 12px 18px;
     }
 
     .navbar nav a {
@@ -885,7 +888,7 @@ footer p {
 
     .hero {
     min-height: 520px;
-    padding: 70px 20px;
+    padding: 65px 20px;
     }
 
     .small-heading {
@@ -894,8 +897,8 @@ footer p {
     }
 
     .hero h1 {
-    font-size: 34px;
-    margin-top: 22px;
+    font-size: 35px;
+    line-height: 1.2;
     }
 
     .hero-description {
@@ -1090,5 +1093,22 @@ section {
     to {
         opacity: 1;
         transform: translateY(0);
+    }
+}
+
+/* Pink Cursor */
+body {
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'%3E%3Cpath d='M3 1 L3 16 L7 12 L10 18 L13 16 L10 11 L16 11 Z' fill='%23c87594' stroke='%23fff9fb' stroke-width='1' stroke-linejoin='round'/%3E%3C/svg%3E") 3 1, auto;
+}
+
+a, button {
+    cursor: pointer;
+}
+
+@media (hover: none) and (pointer: coarse) {
+    body,
+    a,
+    button {
+        cursor: auto;
     }
 }
